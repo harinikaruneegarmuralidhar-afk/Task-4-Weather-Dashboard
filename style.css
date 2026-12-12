@@ -1,0 +1,141 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    min-height: 100vh;
+    background: linear-gradient(135deg, #74ebd5, #9face6);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.container {
+    width: 100%;
+    max-width: 500px;
+    background: white;
+    padding: 35px;
+    border-radius: 20px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+}
+
+header {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+header h1 {
+    color: #263c70;
+    font-size: 28px;
+    margin-bottom: 10px;
+}
+
+header p {
+    color: #777;
+}
+
+.search-section form {
+    display: flex;
+    gap: 10px;
+}
+
+input {
+    flex: 1;
+    min-width: 0;
+    padding: 13px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-size: 15px;
+}
+
+button {
+    padding: 13px 20px;
+    background: #3867d6;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 15px;
+}
+
+button:hover {
+    background: #254da8;
+}
+
+#message {
+    text-align: center;
+    margin-top: 18px;
+    color: #d63031;
+}
+
+.weather-card {
+    margin-top: 25px;
+    padding: 25px;
+    text-align: center;
+    background: #f1f5ff;
+    border-radius: 15px;
+}
+
+.weather-card h2 {
+    color: #263c70;
+    font-size: 25px;
+}
+
+#weatherDescription {
+    color: #666;
+    margin-top: 8px;
+    text-transform: capitalize;
+}
+
+.temperature {
+    font-size: 48px;
+    font-weight: bold;
+    color: #3867d6;
+    margin: 20px 0;
+}
+
+.weather-details {
+    display: flex;
+    justify-content: space-around;
+    gap: 15px;
+    margin-top: 20px;
+}
+
+.weather-details h3 {
+    font-size: 15px;
+    color: #555;
+}
+
+.weather-details p {
+    font-size: 18px;
+    font-weight: bold;
+    margin-top: 8px;
+    color: #263c70;
+}
+
+[hidden] {
+    display: none !important;
+}
+
+@media (max-width: 480px) {
+    .container {
+        padding: 22px;
+    }
+
+    header h1 {
+        font-size: 23px;
+    }
+
+    .search-section form {
+        flex-direction: column;
+    }
+
+    button {
+        width: 100%;
+    }
+}
